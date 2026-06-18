@@ -1,0 +1,36 @@
+Privacy Policy for Deenify
+Last Updated: June 18, 2026
+
+Deenify ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application, Deenify (the "App").
+
+1. Information We Collect
+To provide you with our features (such as Quran progress, streaks, friends, and Qibla direction), we collect the following types of information:
+
+* Account Information: When you register, we collect your email address and username to create and secure your account using Supabase Authentication.
+* Profile Pictures (Avatars): Default gender-based modest avatars are assigned based on your selection. No real personal photos are processed or required.
+* Location Data: We request access to your device's location to find nearby masjids and calculate the Qibla compass direction. 
+  - Location coordinates are processed locally on your device or sent securely to the Google Places API to fetch nearby masjids.
+  - We do NOT store your location coordinates on our servers.
+* App Usage Data: We store your Quran reading progress, streak status, and friend requests in our secure database to sync them across your devices.
+
+2. Sharing Your Information
+We respect your privacy and do not sell or rent your personal information to third parties. Your information is only shared in the following ways:
+* Friends in the App: Your username, streak count, and read progress will be visible to other users whom you explicitly accept as friends.
+* Service Providers: We use Supabase (for database hosting, storage, and authentication) and Google Places (for fetching nearby masjids). These providers handle data in accordance with their privacy policies.
+* Legal Requirements: We may disclose data if required by law or in response to valid legal requests by public authorities.
+
+3. Data Security
+We implement industry-standard security measures (such as SSL encryption and Supabase Row Level Security) to protect your account credentials and personal data from unauthorized access, modification, or disclosure.
+
+4. Data Retention and Deletion
+We retain your account data for as long as your account is active. You may delete your account and clear all associated data (including email, username, streaks, and friends) at any time by contacting us at support@deenify.com or via the App settings.
+
+5. Children's Privacy
+Our App is safe for users of all ages. We do not knowingly collect personal data from children under 13 without parental consent.
+
+6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy in this repository and updating the "Last Updated" date at the top.
+
+7. Contact Us
+If you have any questions or requests regarding this Privacy Policy, please contact us at:
+Email: saadtauseef13@gmail.com
